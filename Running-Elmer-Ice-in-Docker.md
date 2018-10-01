@@ -6,9 +6,11 @@ To download the Elmer/Ice image, issue the command:
 
 To run the Elmer/Ice container with a shared volume (a directory shared by the container and your local machine), issue the following command from the directory you wish to share with the Elmer\Ice container:
 
-**```docker run -v $(pwd):/home/shared_directory it --name=elmerice_instance nwrichmond/elmerice```**
+**```docker run -v $(pwd):/home/glacier/shared_directory -it --name=elmerice_instance nwrichmond/elmerice```**
 
-Note that the container starts in **```/home```** , so use **```cd shared_directory```** or **```cd /home/shared_directory```** to navigate to the directory which can be used to pass data back and forth between the container and your local machine.
+( Note to Windows Users: replace the above ```$(pwd)``` with ```${pwd}``` )
+
+Note that the container starts in **```/home/glacier```** , so use **```cd shared_directory```** or **```cd /home/glacier/shared_directory```** to navigate to the directory which can be used to pass data back and forth between the container and your local machine.
 
 The elmerice image runs with the user "glacier" with sudo privileges (no password required). To install new packages (for example, gmsh and octave), you can use the command:
 
